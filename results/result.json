@@ -1,0 +1,17 @@
+{
+ "name": "ssl_spark",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.8522,
+ "chance": 0.773,
+ "first10_loss": 0.32738,
+ "last10_loss": 0.18698,
+ "gpu_h": 0.253,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 14:54",
+ "notes": "SparK (Tian et al. 2023): ResNet-18 with sparse masking emulated by re-masking after every stage (60 % of 8x8 patches), per-scale mask tokens, hierarchical (UNet-style) decoder, normalised-pixel MSE on masked patches; pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; seed 777"
+}
